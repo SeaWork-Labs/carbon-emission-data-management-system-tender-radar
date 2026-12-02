@@ -1,0 +1,34 @@
+name: carbon-emission-data-management-system-tender-radar
+display_name: "碳排放数据管理系统招投标商机雷达"
+display_name_en: "Carbon Emission Data Management System Tender Radar"
+short_description: "面向碳排放数据管理系统供应商查询碳核算、碳核查、碳盘查、碳足迹、碳数据平台与碳报送披露等招采公告及结果，区分含碳模块能源/园区平台与碳咨询认证。"
+description: "面向碳排放数据管理系统（碳核算、碳核查、碳盘查、碳足迹、产品碳足迹、碳排放MRV、碳数据平台、碳报送与披露、碳配额与碳资产、碳达峰碳中和信息化）供应商发现公开招采线索。根据公告采购标的识别系统形态，环境监测设备、纯能耗监测、能源管理平台、环境工程、碳交易咨询与单纯碳核查认证不自动视为碳排放数据管理系统购置，分别标注。默认全国近30天第1页，分析默认近6个月有限样本；按类别、地区、时间、金额、采购人和企业筛选，输出清单与核验状态。以公告原文及采购文件为准，不虚构功能、数量、资质或中标概率。"
+default_prompt: "请使用 $carbon-emission-data-management-system-tender-radar 帮我查询碳排放数据管理系统（碳核算、碳核查、碳盘查、碳足迹、碳数据平台、碳报送披露等）相关的招采公告与结果，按公告原文区分碳排放数据管理系统、含碳模块的能源或园区平台与单纯碳咨询认证，并给出核验状态与原文链接。"
+examples_zh:
+  - "查全国近30天碳排放数据管理系统与碳核算软件采购公告，先看第1页。"
+  - "查广东碳排放数据管理平台，区分碳核算系统、碳足迹工具与含碳模块能源平台。"
+  - "分析近6个月碳排放数据管理系统招中标公告的地区与品类分布，说明样本范围和限制。"
+examples_en:
+  - "Find nationwide carbon emission data management system and carbon accounting software procurement notices from the past 30 days, starting with page one."
+  - "Find carbon data management platform procurements in Guangdong, distinguishing carbon accounting systems, carbon footprint tools and energy platforms with carbon modules."
+  - "Analyze the regional and category distribution of carbon data management system notices over six months, stating sample limits."
+interface:
+  type: retrieval
+  category: tender
+  display_name: "碳排放数据管理系统招投标商机雷达"
+  default_prompt: "请使用 $carbon-emission-data-management-system-tender-radar 帮我查询碳排放数据管理系统（碳核算、碳核查、碳盘查、碳足迹、碳数据平台、碳报送披露等）相关的招采公告与结果，按公告原文区分碳排放数据管理系统、含碳模块的能源或园区平台与单纯碳咨询认证，并给出核验状态与原文链接。"
+  data_source: "世舶招投标数据 API"
+  supports:
+    - "招标公告查询"
+    - "中标结果查询"
+    - "采购意向查询"
+    - "变更澄清查询"
+    - "按地区/时间/金额/采购人筛选"
+    - "近6个月样本分析"
+  defaults:
+    area: "全国"
+    date_range_days: 30
+    page: 1
+    page_size: 10
+    analysis_window_months: 6
+    analysis_max_pages: 5
